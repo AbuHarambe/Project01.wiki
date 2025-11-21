@@ -5,9 +5,9 @@
 * [Game Pillars Document]()
 * [Core Loop Document]()
 * [Combat Design Bible]()
-* [
-* [
-* [
+* [Technical Overview Document]()
+* [Visual Direction Guide]()
+* [Feature List]()
 **Phase 1**
 
 **Phase 2**
