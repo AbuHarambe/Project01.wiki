@@ -1,6 +1,7 @@
 **Intro**
 
 **Phase 0**
+
 * [High Concpet Document]()
 * [Game Pillars Document]()
 * [Core Loop Document]()
@@ -8,6 +9,7 @@
 * [Technical Overview Document]()
 * [Visual Direction Guide]()
 * [Feature List]()
+
 **Phase 1**
 
 **Phase 2**
