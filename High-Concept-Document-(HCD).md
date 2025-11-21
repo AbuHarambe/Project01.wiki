@@ -108,8 +108,3 @@ The game is designed to be easy to learn, hard to master, with clean pixel art v
 - Combo philosophy: Defined  
 - Art direction: Early conceptual  
 - Coding: Not started (awaiting Technical Overview + CDB)
-
----
-
-## Author
-MonkeyForge Studio  
