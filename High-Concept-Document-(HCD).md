@@ -64,10 +64,10 @@ The game is designed to be easy to learn, hard to master, with clean pixel art v
 ---
 
 ## Visual Style (Overview)
-- Pixel art characters and environments (approx. 48–64px scale)
+- Pixel art characters and environments (32 Pixel Scale)
 - Emphasis on clarity, readable motion, and combat silhouettes
 - Smear frames and impact frames for punchy hits
-- Minimal screenshake; focus on clean hit effects
+- No screenshake; focus on clean hit effects
 
 ---
 
